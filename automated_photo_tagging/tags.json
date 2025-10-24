@@ -1,0 +1,65 @@
+[
+    {
+        "image": "im1.jpg",
+        "tags": [
+            "group",
+            "cars",
+            "truck",
+            "a",
+            "highway",
+            "person",
+            "bus",
+            "of",
+            "on",
+            "car"
+        ],
+        "caption": "a group of cars on a highway"
+    },
+    {
+        "image": "im2.jpeg",
+        "tags": [
+            "down",
+            "truck",
+            "a",
+            "highway",
+            "with",
+            "blue",
+            "driving",
+            "car",
+            "sky"
+        ],
+        "caption": "a car driving down a highway with a blue sky"
+    },
+    {
+        "image": "im3.jpg",
+        "tags": [
+            "street",
+            "down",
+            "a",
+            "bike",
+            "person",
+            "man",
+            "riding",
+            "car",
+            "bicycle"
+        ],
+        "caption": "a man riding a bike down a street"
+    },
+    {
+        "image": "im4.png",
+        "tags": [
+            "a",
+            "next",
+            "bike",
+            "to",
+            "on",
+            "the",
+            "dog",
+            "car",
+            "porch",
+            "sitting",
+            "bicycle"
+        ],
+        "caption": "a dog sitting on the porch next to a bike"
+    }
+]
